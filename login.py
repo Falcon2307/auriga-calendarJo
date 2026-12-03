@@ -36,8 +36,15 @@ with sync_playwright() as p:
 
     page.wait_for_load_state("networkidle")
 
+    print("Page title:", page.title())
+
+    print("Body preview:")
+    print(page.locator("body").inner_text()[:2000])
+
+
     print("Clicking SSO button...")
-    page.get_by_text("SSO ISAE-SUPAERO").click()
+    page.get_by_text("SSO", exact=False).click(timeout=60000)
+    page.screenshot(path="homepage.png")
 
     page.wait_for_timeout(5000)
     print("Current URL:", page.url)
