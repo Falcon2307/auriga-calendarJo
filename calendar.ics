@@ -499,14 +499,6 @@ DESCRIPTION:Sector transition scenarios\n\nInstructor(s): THOMAS PLANES
 LOCATION:61.010 Salle informatique
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Aircraft Structures
-DTSTART:20261207T120000Z
-DTEND:20261207T151500Z
-UID:5648@isae-supaero
-DESCRIPTION:Fuselage\n\nInstructor(s): Federica LOVERO\, Paolo MESSINA
-LOCATION:61.009 Salle informatique
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Aircraft Systems
 DTSTART:20270120T080000Z
 DTEND:20270120T111500Z
@@ -882,15 +874,6 @@ UID:12439@isae-supaero
 DESCRIPTION:Turbofan DGEN 380 (BE cycle + visite musée)\n\nInstructor(s):
   NICOLAS GARCIA ROSA
 LOCATION:38.137A Cours (modulable avec 38.137B)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aircraft Structures
-DTSTART:20261207T070000Z
-DTEND:20261207T101500Z
-UID:5643@isae-supaero
-DESCRIPTION:Calcul cellules - Aileron\n\nInstructor(s): ERIC PAROISSIEN\, 
- Federica LOVERO
-LOCATION:61.009 Salle informatique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Modeling for aeronautical structures
