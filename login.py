@@ -79,7 +79,9 @@ with sync_playwright() as p:
     print("Token captured successfully")
 
     today = date.today()
-    end_date = today + timedelta(days=180)
+
+    start_date = date(2026, 9, 1)
+    end_date = date(2027, 9, 1)
 
     headers = {
         "Authorization": f"Bearer {TOKEN}",
@@ -88,7 +90,7 @@ with sync_playwright() as p:
 
     print(
         f"Requesting planning from "
-        f"{today.isoformat()} "
+        f"{start_date.isoformat()} "
         f"to "
         f"{end_date.isoformat()}"
     )
@@ -96,7 +98,7 @@ with sync_playwright() as p:
     response = requests.get(
         "https://isaesupaero-production.np-auriga.nfrance.net/api/plannings/me",
         params={
-            "startDate": today.isoformat(),
+            "startDate": start_date.isoformat(),
             "endDate": end_date.isoformat(),
         },
         headers=headers,
