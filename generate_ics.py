@@ -1,4 +1,5 @@
 import json
+import re
 from icalendar import Calendar, Event
 from datetime import datetime
 
@@ -80,8 +81,16 @@ def build_calendar(data):
             f'{item["id"]}@isae-supaero'
         )
 
-        if "exam" in description.lower():
+        desc = description.lower()
+        if re.search(r"\bexam\b", desc):
             title = f"🚨 {title}"
+
+        if re.search(r"\bbe\b", desc):
+            title = f"📝 {title} "
+
+        if re.search(r"\btd\b", desc):
+            title = f"📝 {title} "
+
         event.add("summary", title)
         event.add("description", description)
         event.add("location", room)
