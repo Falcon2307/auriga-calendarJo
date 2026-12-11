@@ -27,6 +27,8 @@ def build_calendar(data):
         except Exception:
             pass
 
+
+
         description = item.get("description", "")
 
         room = ""
@@ -78,6 +80,8 @@ def build_calendar(data):
             f'{item["id"]}@isae-supaero'
         )
 
+        if "exam" in description.lower():
+            title = f"🚨 {title}"
         event.add("summary", title)
         event.add("description", description)
         event.add("location", room)
