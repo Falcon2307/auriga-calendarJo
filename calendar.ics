@@ -1010,21 +1010,21 @@ LOCATION:38.047 Informatique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📝 Modeling for aeronautical structures 
-DTSTART:20261022T113000Z
-DTEND:20261022T151500Z
-UID:11156@isae-supaero
-DESCRIPTION:Constrained assembly  - BE 2\n\nInstructor(s): SEBASTIEN SCHW
- ARTZ\, MATTHIEU HOSPITAL
-LOCATION:61.008 Salle informatique
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📝 Modeling for aeronautical structures 
 DTSTART:20261208T123000Z
 DTEND:20261208T154500Z
 UID:11339@isae-supaero
 DESCRIPTION:Marked seminar / BE 2 part 2\n\nInstructor(s): Federica LOVERO
  \, Emma HILLION\, Alen ABRAHAM
 LOCATION:11.138 DCAS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Modeling for aeronautical structures 
+DTSTART:20261022T113000Z
+DTEND:20261022T151500Z
+UID:11156@isae-supaero
+DESCRIPTION:Constrained assembly  - BE 2\n\nInstructor(s): SEBASTIEN SCHW
+ ARTZ\, MATTHIEU HOSPITAL
+LOCATION:61.008 Salle informatique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Human Factors: Understanding Human Behavior
