@@ -91,6 +91,13 @@ def build_calendar(data):
         if re.search(r"\btd\b", desc):
             title = f"📝 {title} "
 
+        if title.strip().lower() == "course":
+            if description and description.strip():
+                title = description.strip()
+
+        if "holidays" in title.lower():
+            title = f"🏖️ {title}"
+
         event.add("summary", title)
         event.add("description", description)
         event.add("location", room)
