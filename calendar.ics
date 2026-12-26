@@ -12,20 +12,20 @@ LOCATION:DCAS Lasbordes P68
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aircraft Structures
+DTSTART:20261119T143000Z
+DTEND:20261119T163000Z
+UID:5206@isae-supaero
+DESCRIPTION:Wing and fuselage sizing\n\nInstructor(s): Paolo MESSINA
+LOCATION:11.134 Cours
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aircraft Structures
 DTSTART:20261117T081500Z
 DTEND:20261117T113000Z
 UID:5501@isae-supaero
 DESCRIPTION:PC Stringer sizing (longeron)\n\nInstructor(s): Federica LOVER
  O
 LOCATION:38.051B Cours DMSM (modulable avec 051A)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aircraft Structures
-DTSTART:20261119T143000Z
-DTEND:20261119T163000Z
-UID:5206@isae-supaero
-DESCRIPTION:Wing and fuselage sizing\n\nInstructor(s): Paolo MESSINA
-LOCATION:11.134 Cours
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aircraft Design Final Project
@@ -1015,21 +1015,21 @@ LOCATION:38.047 Informatique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📝 Modeling for aeronautical structures 
-DTSTART:20261022T113000Z
-DTEND:20261022T151500Z
-UID:11156@isae-supaero
-DESCRIPTION:Constrained assembly  - BE 2\n\nInstructor(s): SEBASTIEN SCHW
- ARTZ\, MATTHIEU HOSPITAL
-LOCATION:61.008 Salle informatique
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📝 Modeling for aeronautical structures 
 DTSTART:20261208T123000Z
 DTEND:20261208T154500Z
 UID:11339@isae-supaero
 DESCRIPTION:Marked seminar / BE 2 part 2\n\nInstructor(s): Federica LOVERO
  \, Alen ABRAHAM\, Emma HILLION
 LOCATION:11.138 DCAS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Modeling for aeronautical structures 
+DTSTART:20261022T113000Z
+DTEND:20261022T151500Z
+UID:11156@isae-supaero
+DESCRIPTION:Constrained assembly  - BE 2\n\nInstructor(s): SEBASTIEN SCHW
+ ARTZ\, MATTHIEU HOSPITAL
+LOCATION:61.008 Salle informatique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Human Factors: Understanding Human Behavior
